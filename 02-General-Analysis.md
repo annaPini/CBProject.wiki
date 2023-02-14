@@ -135,4 +135,4 @@ Here we show as an example a contact maps calculated at the initial frame of the
 
 ![CMAP-mt1mt2.jpg](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/CMAP-mt1mt2.jpg)
 
-The most dark parts represent the regions in which there is more contact between the residues, while the brightest parts correspond to the regions in which there is less contact. In the contact map on the right a discontinuos line in the indicates the region in which the first subunit ends and the secon one begins. It can be observed that the map is symmetric, and for the whole protein the pattern is repeated two times along the main diagonal.
+The most dark parts represent the regions in which there is more contact between the residues, while the brightest parts correspond to the regions in which there is less contact. In the contact map on the right a discontinuos line in the indicates the region in which the first subunit ends and the second one begins. It can be observed that the map is symmetric, and for the whole protein the pattern is repeated two times along the main diagonal.
