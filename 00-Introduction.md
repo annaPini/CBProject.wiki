@@ -86,7 +86,7 @@ To find them another condition is necessary, namely the [TODO]
 # Project structure
 The crystallographic structures are available for many mutations of the $M^{pro}$, but the dynamics of the protein has not been explored yet. The aim of this project is to explore the dynamics of the $M^{pro}$, in particular of the [8DFN mutation](https://www.rcsb.org/structure/8DFN).
 
-## Part 1: Molecular Dynamics Simulation
+## Part 1: [Molecular Dynamics](01-Molecular-Dynamics)
 To explore the role of the mutation in the dynamics of the protein, the wild type structure is compared to the mutated one. In this case, the protein from the [7SI9 complex](https://www.rcsb.org/structure/7SI9) was taken as the wild type reference, after discarding the additional ligand present in the PDB file.
 
 Given that the protein is composed of two monomers, we aimed to investigate how the quaternary interactions of the protein affects the dynamics of the subunits. For achieving this, each full protein evolution is compared to the evolution of its respective single subunit. As a result, a single simulation run consists of 4 trajectories.
@@ -107,16 +107,14 @@ In summary, by following the workflow of this project 8 different trajectories a
 | **wt2_rep1** | wild-type    | 2 | second |
 
 
-## Part 2: General Analysis
+## Part 2: [General Analysis](02-General-Analysis)
 In the general analysis we focus on the equilibrium configurations and on the conformational changes of all the trajectories. The methods shown are **Root Mean Square Deviation (RMSD)**, **Root Mean Square Fluctuation (RMSF)**, **Radius of Gyration (RGYR)** and **Contact Map (CMAP)**.
 
-## Part 3: Detailed Analysis
+## Part 3: [Detailed Analysis](03-Detailed-Analysis)
 The following part of the analysis focuses mainly on one repetition of the mutated type protein, **mt2_rep0**.
 The results from the methods introduced in the previous section are used as a basis to choose frames of interest from the trajectory, which are further studied. The residues from and near the active site are also explored in more detail.
 
 For this section, the usage of RMSD values is expanded by introducing clustering methods, namely **Hierarchical Clustering** and **Principal Components Analysis (PCA)**. Additionally, an enhanced way of visualizing CMAP values is presented, denominated here **Dynamic Contact Map Differences (DCMD)**. The **Block Standard Error Analysis (BSE)** and the **Pyinteraph** methodology are also introduced during the analysis.
 
-<!-- When we observed its evolution we observed how the chain around the active site opens, and at the same time in the upper part the chain closes on itself -->
-
-## Part 4: Solvent Analysis
+## Part 4: [Solvent Analysis](04-Solvent-Analysis)
 The last part of the analysis focuses on the behaviour of water during the simulation. We aimed to calculate the density of water molecules, in relation with the hydrophobic and hydrophilic residues of the protein. For achieving this, a new methodology named **Water Average Density (WAD)** is proposed. The analysis is further complemented by means of the **Solvent Accessible Surface Area (SASA)** command provided by GROMACS.
