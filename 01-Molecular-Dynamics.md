@@ -1,5 +1,5 @@
 # Input preparation
-The original PDB files for both [https://www.rcsb.org/structure/8DFN](mutated) and [https://www.rcsb.org/structure/7SI9](wild) types were obtained from the PDB website. The chosen PDB wild-type entry contained an additional ligand, which was manually removed from the file. These two PDB structures were then given as input to the [www.charmm-gui.org](Charmm-gui) *Input Generator* tool. This tool produces the input files for the different simulations, namely by:
+The original PDB files for both [mutated](https://www.rcsb.org/structure/8DFN) and [wild](https://www.rcsb.org/structure/7SI9) types were obtained from the PDB website. The chosen PDB wild-type entry contained an additional ligand, which was manually removed from the file. These two PDB structures were then given as input to the [Charmm-gui](www.charmm-gui.org) *Input Generator* tool. This tool produces the input files for the different simulations, namely by:
 
 - Constructing the simulation box
 - Adding water and ions into the system
@@ -114,4 +114,4 @@ Finally, to stop the protein from rotating during the trajectories, the command 
 
 ![3_rottrans.gif](https://github.com/annaPini/CBProject/blob/main/report/1_MD/3_rottrans.gif)
 
-The aligned trajectories are now ready to be used in the [https://github.com/annaPini/CBProject/wiki/02-General-Analysis](General Analysis).
+The aligned trajectories are now ready to be used in the [General Analysis](02-General-Analysis).
