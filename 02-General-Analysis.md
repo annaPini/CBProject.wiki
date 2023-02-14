@@ -70,6 +70,7 @@ Here we observe two deeply different behaviour in the RMSD. In $rep0$ the values
 ![RMSD2D-wt2.jpg](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RMSD2D-wt2.jpg)
 
 The RMSD values in both repetitions seems to be similar. In $rep1$ a change in conformation seems to occur around frame 3000.
+
 # RMSF
 The protein is composed of many atoms which move during the evolution of the system. To understand which parts of the protein are more mobile it is useful to calculate the root mean square fluctuations for each atom.
 The RMSF related to atom $i$ is defined as:
@@ -86,7 +87,21 @@ The RMSF graphs are compatible with the RMSD ones. As regards $rep0$, we can obs
 ![RMSF-mt1_rep0-mt2_rep0.png](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RMSF-mt1_rep0-mt2_rep0.png)
 
 Here we present the RMSF of the whole protein with the one computed for only a subunit. In this way we can explore how the fluctuations of atoms in a given subunit are correlated to the fluctuations in the other subunit.
-We observe that for the protein with two subunitns the RMSF is lower than the one calculate for one subunit alone. This means that the system with two subunits is more stable than the system with only one subunit.
+We observe that for the protein with two subunits the RMSF is lower than the one calculate for one subunit alone. This means that the system with two subunits is more stable than the system with only one subunit.
+
+
+![RMSF-mt2.png](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RMSF-mt2.png)
+
+![RMSF-mt2_rep0-wt2_rep0.png](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RMSF-mt2_rep0-wt2_rep0.png)
+
+![RMSF-wt1.png](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RMSF-wt1.png)
+
+![RMSF-wt1_rep0-wt2_rep0.png](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RMSF-wt1_rep0-wt2_rep0.png)
+
+![RMSF-wt2.png](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RMSF-wt2.png)
+
+
+
 # Radius of Gyration
 From VMD it can be observed that even though the protein fluctuates, its shape remains constant. To check if the protein elongates during its evolution it is useful to calculate the radius of gyration:
 $$ RGYR(\Delta t) = \sqrt{\frac{\sum_{i=1}^{N}m_{i}(r_{i}(\Delta t)-R_{cm})^{2}}{\sum_{i=1}^{N} m_{i}}}$$
@@ -99,15 +114,15 @@ In the following graphs we present the radii of gyration for the four system. Th
 
 ![RGYR-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RGYR-mt1.png)
 
-The radius of gyration, RGYR, for $rep0$ presents a peack aroung frame 900, and two local maxima around frame 2000 and frame 4000. A non constant RGYR could mean that the protein is changing shape, then it is compatible with a change of the configuration. The RGYR for $rep1$ oscillates around $220nm$ and it slightly increases between frame 1000 and frame 3800. In this interval it is possible that occurs a conformational change.
+The radius of gyration, RGYR, for $rep0$ presents a peak around frame 900, and two local maxima around frame 2000 and frame 4000. A non constant RGYR could mean that the protein is changing shape, then it is compatible with a change of the configuration. The RGYR for $rep1$ oscillates around $220nm$ and it slightly increases between frame 1000 and frame 3800. In this interval it is possible that occurs a conformational change.
 
 ![RGYR-mt2.png](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RGYR-mt2.png)
 
-The values of the RGYR are extremly noisy, then it is quite difficult to understand if a change of conformation occurs. In $rep1$ a peack is observed around frame 4800, and in $rep0$ the same peack occurs around frame 5500. We think that the protein assumes the similar configurations around frame 4800 and 5500.
+The values of the RGYR are extremely noisy, then it is quite difficult to understand if a change of conformation occurs. In $rep1$ a peak is observed around frame 4800, and in $rep0$ the same peak occurs around frame 5500. We think that the protein assumes the similar configurations around frame 4800 and 5500.
 
 ![RGYR-wt1.png](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RGYR-wt1.png)
 
-The values of the RGYR quite agree approximately until frame 1800 and starting from frame 5500 to the end. Starting from frame 2000 the RGYR of $rep1$ increases and reaches a peack around frame 4000.
+The values of the RGYR quite agree approximately until frame 1800 and starting from frame 5500 to the end. Starting from frame 2000 the RGYR of $rep1$ increases and reaches a peak around frame 4000.
 
 ![RGYR-wt2.png](https://github.com/annaPini/CBProject/blob/main/report/2_GeneralAnalysis/RGYR-wt2.png)
 
