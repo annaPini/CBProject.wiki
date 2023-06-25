@@ -28,3 +28,6 @@ We have observed that during the trajectory,around frame 5000, the lower part of
 We adressed this problem by means of Pyinteraph, a software designed to identify interaction networks. We managed to explore Hidrophobic and Salt Bridges interactions, while we found some problems with the H-Bonds interactions.
 Before using Pyinteraph we removed the periodic boundary conditions and we checked that no large transitions were present in the evolution of the protein.
 
+# Sasa
+
+# Block Analysis
