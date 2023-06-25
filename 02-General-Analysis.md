@@ -1,5 +1,8 @@
 The source code for the general, detailed and solvent analysis is found in the folder ```src_analysis```. It contains scripts for both calculation and visualization of the results. Numerical results are stored in a folder created while executing ```src_md/3_POST.sh```, called ```data_analysis```.
+# RAMACHANDRAN MAP
+We compare the theoretical ramachandran map with the experimental one to check if the protein assumes allowed configurations during its evolution. From the graphs below we notice that the great majority of the points falls into the gray region, meaning that the protein assumes allowed configurations. Few points fall in the black region, but this could correspond to unstable configurations, in which the protein is moving more.
 
+caption: In the graph is represented the Ramachandran map for the protein. Each point represents a frame in the simulation. 
 # RMSD
 From the trajectories visualized in VMD it can be seen how the protein fluctuates during its evolution in water. The first frame, which is the PDB file taken from crystallographic experiments, represents the protein in a structure far from equilibrium.
 During its evolution, the system should move towards a minimum of the free energy, and reach more stable configurations.
