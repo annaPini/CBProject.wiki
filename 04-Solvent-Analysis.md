@@ -10,3 +10,6 @@ The most suitable model for our system was the $TIP3P$, This water model is wide
 This model, as many other frequently used, ignores the proton hopping from one molecule to another, which favours the cluster formation. It describes the water as a planar molecule, with three interaction sites, an Oxygen atom and two Hidrogens. The atoms interact due to the Coulomb interaction and are modelled as point like particles. The long range electrostatic interaction is truncated after a cutoff distance. The Oxygen atom also interacts with other molecules by means of the Lennard-Jones interaction.
 
 # WAD
+
+# SASA
+Another way to investigate the distribution of water molecule around the protein consists in using a GROMACS tool: SASA, which computes the solvent accessible surface area. The input file consists in all the non solvent atoms, that is the entire protein. 
