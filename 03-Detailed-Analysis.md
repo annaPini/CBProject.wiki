@@ -16,6 +16,12 @@ The system under study consists in a large number of molecules, then we have an 
 
 ![pca-mt1r0.png](https://github.com/annaPini/CBProject/blob/main/report/figures/pca/mt1.png)
 
+![pca-mt1r0.png](https://github.com/annaPini/CBProject/blob/main/report/figures/pca/mt2.png)
+
+![pca-mt1r0.png](https://github.com/annaPini/CBProject/blob/main/report/figures/pca/wt1.png)
+
+![pca-mt1r0.png](https://github.com/annaPini/CBProject/blob/main/report/figures/pca/wt2.png)
+
 ![pca-mt1r0.png](https://github.com/annaPini/CBProject/blob/main/report/animations/pca.gif)
 
 In the graph on the left are represented the clusters for the trajectory under study for the most important components. In both graphs each point represents a frame. We notice that many clusters are present, in particular a cluster with the initial frames and one with the final frames. The graph on the right represents all the components. We notice that the configurations of the points change when switching from a component to another.
