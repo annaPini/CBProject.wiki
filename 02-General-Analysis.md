@@ -94,6 +94,9 @@ Here we observe two deeply different behaviour in the RMSD. In $rep0$ the values
 ### wt2
 The RMSD values in both repetitions seems to be similar. In $rep1$ a change in conformation seems to occur around frame 3000.
 
+### Difference between repetitions for single-subunit trajectories
+We noticed that the RMSD matrices of $rep0$ and $rep1$ behaved in a highly different way.
+
 # RMSF
 The protein is composed of many atoms which move during the evolution of the system. To understand which parts of the protein are more mobile it is useful to calculate the root mean square fluctuations for each atom.
 The RMSF related to atom $i$ is defined as:
