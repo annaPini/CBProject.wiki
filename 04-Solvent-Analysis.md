@@ -13,3 +13,13 @@ This model, as many other frequently used, ignores the proton hopping from one m
 
 # SASA
 Another way to investigate the distribution of water molecule around the protein consists in using a GROMACS tool: SASA, which computes the solvent accessible surface area. The input file consists in all the non solvent atoms, that is the entire protein. 
+
+![sasa-area.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/area.png)
+
+![sasa-oa.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/oa.png)
+
+![sasa-or.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/or.png)
+
+![sasa-sfe.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/sfe.png)
+
+![sasa-volume.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/volume.png)
