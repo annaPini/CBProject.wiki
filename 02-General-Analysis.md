@@ -104,6 +104,9 @@ The RMSF related to atom $i$ is defined as:
 $$ RMSF_{i} = \sqrt{<\Delta \vec{r_{i}}>^{2}} $$
 where $<\Delta \vec{r_{i}}>$ is the mean deviation of the atom from its equilibrium position.
 
+
+## Comparing repetitions of the same system
+
 In the graphs below it can be seen that some atoms have a larger RMSF, meaning that they are more mobile during the evolution of the protein.
 
 ![RMSF-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/mt1.png)
