@@ -95,8 +95,9 @@ Here we observe two deeply different behaviour in the RMSD. In $rep0$ the values
 The RMSD values in both repetitions seems to be similar. In $rep1$ a change in conformation seems to occur around frame 3000.
 
 ### Difference between repetitions for single-subunit trajectories
-We noticed that the RMSD matrices of $rep0$ and $rep1$ behaved in a highly different way.
-
+We noticed that the RMSD matrices of $rep0$ and $rep1$ behaved in a highly different way. We think that this happens because the system has not equilibrated in the $300 ns$ of simulation time. This effect is more evident for $mt1$ and $wt1$, which may be due to the fact that the protein consists of two subunits in nature. The systems with one subunit are artificial and might be more unstable. This explain why the protein requires two identical subunits. 
+The initial velocities are different for the two repetitions of the same simulation since they are randomly taken from a Maxwell-Boltzmann distribution at fixed temperature. We also noticed that after the energy minimisation step the positions of the heavy atoms change and the same happens after the following steps (NVT, NPT euilibration). Perhaps these small deviations in the initial conditions (GRO file used for the unrestrained MD) influence the trajectory in a significant way, specially for the systems with one subunit.
+ 
 # RMSF
 The protein is composed of many atoms which move during the evolution of the system. To understand which parts of the protein are more mobile it is useful to calculate the root mean square fluctuations for each atom.
 The RMSF related to atom $i$ is defined as:
