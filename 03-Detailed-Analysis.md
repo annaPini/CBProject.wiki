@@ -29,15 +29,6 @@ In the graph on the left are represented the clusters for the trajectory under s
 
 The graph on the right represents the covariance between the components. Similar to other dynamic plots presented before, a row of the covariance matrix can be observed at a time by using the slider.
 
-
-# Pyinteraph
-We have observed that during the trajectory,around frame 5000, the lower part of the protein enhances and at the same time the upper part moves too. We wondered if there are some correlations between these fluctuations, in particular we wanted to explore in detail what kind of interaction occurs between the residues involved.
-We adressed this problem by means of Pyinteraph, a software designed to identify interaction networks. We managed to explore Hidrophobic and Salt Bridges interactions, while we found some problems with the H-Bonds interactions.
-Before using Pyinteraph we removed the periodic boundary conditions and we checked that no large transitions were present in the evolution of the protein.
-
-![pyinteraph.png](https://github.com/annaPini/CBProject/blob/main/report/figures/pyinteraph/sb_hc.png)
-In the graph above are represented two graphs with the salt bridges and the hydrophobic interactions between couples of residues. Two hydrophobic residues interact if the center of mass of the side chain of the two residues is found within 5 Å. Two charged groups interact if their distance is less than 2.5 Å. In this case the distance between residues is computed as the shortest distance between two of their atoms.
-
 # Block Analysis
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/mt1.png)
 
@@ -46,4 +37,9 @@ In the graph above are represented two graphs with the salt bridges and the hydr
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/wt1.png)
 
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/wt2.png)
+
+# Pyinteraph
+We have observed that during the trajectory,around frame 5000, the lower part of the protein enlarges and at the same time the upper part moves too. We wondered if there are some correlations between these fluctuations, in particular we wanted to explore in detail what kind of interaction occurs between the residues involved. We adressed this problem by means of Pyinteraph, a software designed to identify interaction networks. We managed to explore Hidrophobic and Salt Bridges interactions, while we found some problems with the H-Bonds interactions.
+![pyinteraph.png](https://github.com/annaPini/CBProject/blob/main/report/figures/pyinteraph/sb_hc.png)
+In the graph above are represented two graphs with the salt bridges and the hydrophobic interactions between couples of residues. Two hydrophobic residues interact if the center of mass of the side chain of the two residues is found within 5 Å. Two charged groups interact if their distance is less than 2.5 Å. In this case the distance between residues is computed as the shortest distance between two of their atoms.
 
