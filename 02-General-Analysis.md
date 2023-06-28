@@ -129,36 +129,33 @@ We observe that when the mutation is introduced to a single subunit, it becomes 
 # Radius of Gyration
 From VMD it can be observed that even though the protein fluctuates, its shape remains constant. To check if the protein elongates during its evolution it is useful to calculate the radius of gyration:
 $$ RGYR(\Delta t) = \sqrt{\frac{\sum_{i=1}^{N}m_{i}(r_{i}(\Delta t)-R_{cm})^{2}}{\sum_{i=1}^{N} m_{i}}}$$
-where
 - $m_{i}$ is the mass of atom $i$
 - $r_{i}$ is the position of atom $i$ at time $\Delta t$
 - $R_{cm}$ is the center of mass
 
+For better understanding what kind of fluctuations are represented by RMSF, we can observe the Radius of Gyration for the trajectories. In the graphs below, whenever a frame has a larger Radius of Gyration, we think that maybe some residue is being "unwrapped", which implies a larger RMSF value for those residue. 
 In the following graphs we present the radii of gyration for the four system. The noise is large, then few assumptions can be done as regard the compatibility between the two sets of data and the configurational changes of the protein. The RMSF computed for $rep0$ and $rep1$ seem to agree more for $mt2$ and $wt2$, then for the evolution for the whole protein. This could mean that a single subunit is less stable than two subunits linked together.
 
 ![RGYR-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rgyr/mt1.png)
-
-The radius of gyration, RGYR, for $rep0$ presents a peak around frame 900, and two local maxima around frame 2000 and frame 4000. A non constant RGYR could mean that the protein is changing shape, then it is compatible with a change of the configuration. The RGYR for $rep1$ oscillates around $220nm$ and it slightly increases between frame 1000 and frame 3800. In this interval it is possible that occurs a conformational change.
-
 ![RGYR-mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rgyr/mt2.png)
-
-The values of the RGYR are extremely noisy, then it is quite difficult to understand if a change of conformation occurs. In $rep1$ a peak is observed around frame 4800, and in $rep0$ the same peak occurs around frame 5500. We think that the protein assumes the similar configurations around frame 4800 and 5500.
-
 ![RGYR-wt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rgyr/wt1.png)
-
-The values of the RGYR quite agree approximately until frame 1800 and starting from frame 5500 to the end. Starting from frame 2000 the RGYR of $rep1$ increases and reaches a peak around frame 4000.
-
 ![RGYR-wt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rgyr/wt2.png)
 
-The RGYR of the two repetitions quite agree, it seems they both evolve with a sinusoidal trend.
+MT1: The radius of gyration, RGYR, for $rep0$ presents a peak around frame 900, and two local maxima around frame 2000 and frame 4000. A non constant RGYR could mean that the protein is changing shape, then it is compatible with a change of the configuration. The RGYR for $rep1$ oscillates around $220nm$ and it slightly increases between frame 1000 and frame 3800. In this interval it is possible that occurs a conformational change.
+
+MT2: The values of the RGYR are extremely noisy, then it is quite difficult to understand if a change of conformation occurs. In $rep1$ a peak is observed around frame 4800, and in $rep0$ the same peak occurs around frame 5500. We think that the protein assumes the similar configurations around frame 4800 and 5500.
+
+WT1: The values of the RGYR quite agree approximately until frame 1800 and starting from frame 5500 to the end. Starting from frame 2000 the RGYR of $rep1$ increases and reaches a peak around frame 4000. This peak is probably the caused for having a terminal peak in the RMSF.
+
+WT2: The RGYR of the two repetitions quite agree, it seems they both evolve with a sinusoidal trend.
+
 
 # Contact Map
-The protein is constituted by a folded chain composed of atoms linked together. Non subsequent atoms can be near enough to interact even if they are not adjacent. The contact maps shows the links between atoms only for a single frame, and a more detailed analysis of interactions in the protein is performed in the following part of this work.
-The contact map is defined in 2D, then it is not possible to overlap the graphs as we did for RMSF, RMSD and RGYR.
-Here we show as an example a contact maps calculated at the initial frame of the trajectory. The initial frame is the same for the two trajectories, namely rep0 and rep1, then the contact map results to be the same.
+The protein is constituted by a folded chain composed of atoms linked together. Non subsequent atoms can be near enough to interact even if they are not adjacent. The contact maps shows the distance between atoms only for a single frame, and a more detailed analysis of interactions in the protein is performed in the following part of this work.
+Here we show as an example a contact maps calculated at the initial frame of the trajectory. The contact maps at the initial frames for both repetitions of $wt1$ and $mt1$ are almost identical because the structure is basically the same. Intuiteitevelly the upper left and lower right quadrants of the contact map of the $wt2$ and $mt2$ are very similar to their monomeric couterparts.
 
 ![CMAP-mt1.jpg](https://github.com/annaPini/CBProject/blob/main/report/figures/cmap/mt1f0.png)
-
 ![CMAP-mt2.jpg](https://github.com/annaPini/CBProject/blob/main/report/figures/cmap/mt2f0.png)
 
-The most dark parts represent the regions in which there is more contact between the residues, while the brightest parts correspond to the regions in which there is less contact. In the contact map on the right a discontinuous line in the indicates the region in which the first subunit ends and the second one begins. It can be observed that the map is symmetric, and for the whole protein the pattern is repeated two times along the main diagonal.
+The most dark parts represent the regions in which there is more contact between the residues, while the brightest parts correspond to the regions in which there is less contact. In the contact map on the right a discontinuous line in the indicates the region in which the first subunit ends and the second one begins. It can be observed that the map is symmetric.
+Some secondary structure can be inferred by observing the lines tangent to the main diagonal, namely antiparallel $\beta$ sheets. 
