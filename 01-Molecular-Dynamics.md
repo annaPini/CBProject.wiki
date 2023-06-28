@@ -99,26 +99,26 @@ The benchmark process for choosing the right amount of cores is as following. Th
 In the two graphs below it is shown, as an example, the benchmark performed for the NVT equilibration. It can be easily observed that the nanoseconds in the simulation processed in a day, in $ns/day$, and the efficiency, in $h/ns$ then the hours to perform a nanosecond of simulation,depend on the wall time. 
 It can be also observed that the outcomes obtained for different repetions are different.
 
-![benchmark_nvt_10_30_h_ns.png](https://github.com/annaPini/CBProject/blob/main/report_figures/1_MD/benchmark_nvt_10_30_h_ns.png)
+![benchmark_nvt_10_30_h_ns.png](https://github.com/annaPini/CBProject/blob/main/report/figures/_md/benchmark_nvt_10_30_h_ns.png)
 
-![benchmark_nvt_10_30_ns_day.png](https://github.com/annaPini/CBProject/blob/main/report_figures/1_MD/benchmark_nvt_10_30_ns_day.png)
+![benchmark_nvt_10_30_ns_day.png](https://github.com/annaPini/CBProject/blob/main/report/figures/_md/benchmark_nvt_10_30_ns_day.png)
 
 
 # Post processing
 If the resulting ```md_plain.xtc``` trajectories are observed, it is evident that they need further processing before analysing them. The script ```3_POST.sh``` is provided to deal with this. This is how the trajectories behave originally:
 
-![0_plain.gif](https://github.com/annaPini/CBProject/blob/main/report_figures/1_MD/0_plain.gif)
+![0_plain.gif](https://github.com/annaPini/CBProject/blob/main/report/animations/0_plain.gif)
 
 First of all, the boundary conditions and the diffusive dynamics are removed, by executing the command ```echo 1 0 | gmx trjconv -s 4_MD/md_plain.tpr -f 4_MD/md_plain.xtc -o md-nojump.xtc -pbc nojump -center```. ```echo 1``` automatically chooses the protein as centering reference, while ```echo 0``` indicates that the whole system should be centered. The outcome looks like this:
 
-![1_nojump.gif](https://github.com/annaPini/CBProject/blob/main/report_figures/1_MD/1_nojump.gif)
+![1_nojump.gif](https://github.com/annaPini/CBProject/blob/main/report/animations/1_nojump.gif)
 
 Notably, the solvent molecules diffuse out of the simulation box. To fix this, the command ```echo 3 0 | gmx trjconv -s 4_MD/md_plain.tpr -f md-nojump.xtc -o md-center.xtc -pbc mol -center``` is used.
 
-![2_center.gif](https://github.com/annaPini/CBProject/blob/main/report_figures/1_MD/2_center.gif)
+![2_center.gif](https://github.com/annaPini/CBProject/blob/main/report/animations/2_center.gif)
 
 Finally, to stop the protein from rotating during the trajectories, the command ```echo 1 0 | gmx trjconv -s 4_MD/md_plain.tpr -f md-center.xtc -o md-rottrans.xtc -fit rot+trans``` is employed. As the protein is being fixed in the center, the box of water molecules adopt the rotation the protein had before, but this behavior will not affect much the subsequent analyses.
 
-![3_rottrans.gif](https://github.com/annaPini/CBProject/blob/main/report_figures/1_MD/3_rottrans.gif)
+![3_rottrans.gif](https://github.com/annaPini/CBProject/blob/main/report/animations/3_rottrans.gif)
 
 The aligned trajectories are now ready to be used in the [General Analysis](02-General-Analysis).
