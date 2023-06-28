@@ -1,18 +1,19 @@
-In this section we analyse in detail the dynamics of the mt2_rep0 trajectory, because we noticed a particular behaviour in the evolution of the protein visualised in VMD, namely the protein opens up at frame ~5500. We noticed that the protein behaves in this way only in the mutated version and to better observe this phenomenon we calculated the difference between the contact map of the closed configuration and the one of the opened one. From the evolution in VMD we also noticed that the active site gets closed, probably because of the mutation. We compared with the evolution of the wild type and we noticed that in this case the active site does not behave in this way.
+In this section, we aimed to deepen the analysis of some trajectory of interest. With hierarchical clustering and PCA of the trajectories' RMSD values, we find an interesting behaviour in $mt2_rep0$. For better understanding this phenomenon, we introduce a specialized version of the contact map analysis, abbreviated DCMD, were we calculate the difference between the contact map of different. We observe an interesting result at frame ~5500, which we then check in VMD and find out it is caused by the protein "opening up" momentarily. From the evolution in VMD we also noticed that the active site gets "closed" near the end of the trajectory, probably because of the mutation. We compared with the evolution of the wild type and we noticed that in this case the active site does not behave in this way.
 
-# Clustering and PCA
-In the general analysis section we calculated the RMSD for the mt2_rep0 trajectory. The RMSD is only an indicator of the stability of the protein, then considering only this parameter we cannot be sure that system is at equilibrium. To have a better insight of the possible configuration changes we use the clustering method. With this procedure we aim to identify clusters for each frame. In each cluster collects the frames particularly near to each other.
+# Hierarchical Clustering and PCA
+In the general analysis section we calculated the RMSD for the trajectories. The RMSD is only an indicator of the stability of the protein, then considering only this parameter we cannot be sure that system is at equilibrium. To have a better insight of the possible configuration changes we use the hierarchical clustering method. With this procedure we aim to identify clusters for each frame, where each cluster collects the frames particularly near to each other (in terms of RMSD). We set the clustering linkage method as *ward* and the labelling criterion as *distance*.
 
 ![clustering-mt1r0.png](https://github.com/annaPini/CBProject/blob/main/report/figures/clustering/mt1r0.png)
-We begin the clustering analysis from the RMSD calculated in the previous section and we introduce clusters. The points belonging to the same cluster represent configurations near to each other. To decide which frames are near it is necessary to introduce a threshold, on the difference between two RMSD values. In the graph we notice that the points belonging to the same cluster are not necessary subsequent values of the RMSD.   
+
+We begin the clustering analysis by introducing clusters to the RMSD calculated in the previous section. Hopefully, the points belonging to the same cluster represent configurations near to each other. To decide which frames are near it is necessary to introduce a threshold, on the difference between two RMSD values. This is given by the $t value$ of the clustering method. However, in the graph we notice that the points belonging to the same cluster are not necessary subsequent values of the RMSD.   
 
 ![clusters_1](https://github.com/annaPini/CBProject/blob/main/report/animations/clusters_1.gif)
 In this graph we represented the clusters for different values of the parameter t. For lower values of t the number of cluster increases.
 
 ![clusters_2](https://github.com/annaPini/CBProject/blob/main/report/animations/clusters_2.gif)
-In this graph we change the reference frame in the RMSD calculation and we keep fixed the number of clusters. We pointed out each of the three clusters and we notice that some points belonging to the yellow cluster lie in the first part of the trajectory while the grat majority of them is at the end of the trajectory.
+In this graph we change the reference frame in the RMSD calculation and we keep fixed the number of clusters. We highlighted each of the three clusters and we notice that some points belonging to the yellow cluster lie in the first part of the trajectory while the great majority of them is at the end of the trajectory.
 
-The system under study consists in a large number of molecules, then we have an high amount of data to analyse. To understand which variables contain the greater amount of information we apply the principal component analysis.
+The trajectories under study consist in a large number of particles and frames. Dealing with many degrees of freedom is challenging, so dimensionality reduction techniques such as PCA prove to be useful. These allows us to represent the system in a more comprensible way, which helps to understand how the datapoints (in our case, the frames) are distributed. Having said this, we applied PCA to the RMSD values to observe possible clusters in this other way.
 
 ![pca-mt1r0.png](https://github.com/annaPini/CBProject/blob/main/report/figures/pca/mt1.png)
 
@@ -24,7 +25,9 @@ The system under study consists in a large number of molecules, then we have an 
 
 ![pca-mt1r0.png](https://github.com/annaPini/CBProject/blob/main/report/animations/pca.gif)
 
-In the graph on the left are represented the clusters for the trajectory under study for the most important components. In both graphs each point represents a frame. We notice that many clusters are present, in particular a cluster with the initial frames and one with the final frames. The graph on the right represents all the components. We notice that the configurations of the points change when switching from a component to another.
+In the graph on the left are represented the clusters for the trajectory under study for the most important components. In this graph each point represents a frame. We notice that many clusters are present, in particular a cluster with the initial frames and one with the final frames. 
+
+The graph on the right represents the covariance between the components. Similar to other dynamic plots presented before, a row of the covariance matrix can be observed at a time by using the slider.
 
 
 # Pyinteraph
