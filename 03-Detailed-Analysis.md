@@ -29,14 +29,9 @@ In the graph on the left are represented the clusters for the trajectory under s
 
 The graph on the right represents the covariance between the components. Similar to other dynamic plots presented before, a row of the covariance matrix can be observed at a time by using the slider.
 
-# Block Analysis
-![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/mt1.png)
+# DCMD
 
-![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/mt2.png)
-
-![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/wt1.png)
-
-![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/wt2.png)
+# VMD
 
 # Pyinteraph
 We have observed that during the trajectory,around frame 5000, the lower part of the protein enlarges and at the same time the upper part moves too. We wondered if there are some correlations between these fluctuations, in particular we wanted to explore in detail what kind of interaction occurs between the residues involved. We adressed this problem by means of Pyinteraph, a software designed to identify interaction networks. We managed to explore Hidrophobic and Salt Bridges interactions, while we found some problems with the H-Bonds interactions.
