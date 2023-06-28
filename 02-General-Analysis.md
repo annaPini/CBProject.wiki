@@ -37,50 +37,61 @@ It is important to remember that this quantity is only an indicator of the stabi
 Furthermore, before calculating the RMSD it is necessary to perform an alignment between the structures. In our case, this was performed in the post-processing described before.
 
 ## RMSD visualization - 1D
-A frame from the trajectory can be taken as a reference point for the RMSD with other frames, as a means of general comparison between conformations and their evolution. By taking the respective row from the RMSD matrix, a fixed 1D representation can be obtained. The classes ```RMSD_visualize.RMSD_1D``` and ```RMSD_visualize.RMSD_1D_Compare``` were defined with this purpose in mind (the latter allows for plotting two RMSD lines simultaneously).
+A frame from the trajectory can be taken as a reference point for the RMSD with other frames, as a means of general comparison between conformations and their evolution. By taking the respective row from the RMSD matrix, a fixed 1D representation can be obtained. The classes ```visualizations.Plotter_RMSD_1D``` and ```visualizations.Plotter_RMSD_1D_Compare``` were defined with this purpose in mind (the latter allows for plotting two RMSD lines simultaneously).
 
 In the following plots, the RMSD is visualized with respect to the initial frame, to estimate if the proteins reach an equilibrium during the evolution of the system (i.e. a plateau on RMSD values with respect to the original structure). Furthermore, each plot contains both simulation repetitions, which allows to directly compare them. In general, the noise is quite high, and it is not straightforward to identify the stable or equilibrium regions on the plots.
 
 ![RMSD1D-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsd/1d_mt1.png)
-The first system, ```mt1```, presents large differences in their RMSD values. An important disturbance seems to occur around frame 900 for $rep0$ (but not for $rep1$) and a change in the trend of configurations can be noticed. Always in $rep0$ we observe an equilibrium region approximately between frame 2100 and frame 3800. However, before frame 2000 an extremely noisy region occurs, and after frame 4000 it seems that the configuration of the protein changes. Meanwhile, in $rep1$ the RMSD fluctuates around a constant value and is much less noisy than the $rep0$ one. The only relevant change occurs between frame 2000 and frame 3000, which might be a slight conformational change.
-
-All classes inherited by ```RMSD_visualize.RMSD_1D``` also allow to "slide" the reference frame in an interactive manner. This allows for a better understanding of the whole RMSD matrix, as exemplified bellow.
-
-![RMSD1D-mt1.gif](https://github.com/annaPini/CBProject/blob/main/report/animations/rmsd.gif)
-
-The $rep1$ values slightly oscillate around a constant value, while the values for the $rep0$ show a more dynamic trend. It can be observed that when the reference frame is approximately between frame 2100 and frame 5000 the two RMSD tend to coincide in the central region. In general, the stability of this system is doubtful, so observing its wild-type analogous ```wt1``` perhaps provides more information.
 
 ![RMSD1D-wt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsd/1d_wt1.png)
-
-The RMSD of $rep0$ is quite low and it seems to oscillate around a constant value. It seems that no major changes of configuration occur. On the other side, the RMSD of $rep1$ undergoes several changes. At frame 800 it changes abruptly, perhaps consequence of a similar disturbance as suffered by mt1_rep0. Until frame 4000 it seems that the protein stays in the same equilibrium configuration, only to then present extreme changes on the RMSD values.
-
-Overall, the system with only one subunit seems to be highly unstable, sometimes apparently reaching equilibrium quickly while other times undergoing extreme changes because of slight perturbations. This is most likely related to the fact that this system does not operate in nature, as the protein is expected to be constituted by two monomers. Perhaps this is so because having two monomers provides structural stability to the polypeptides, and could explain why this is the form found in nature. Effectively, when checking the evolution of the dimeric systems (```wt2```, ```mt2```), a higher stability is observed:
 
 ![RMSD1D-wt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsd/1d_wt2.png)
 
 ![RMSD1D-mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsd/1d_mt2.png)
 
+### mt1
+The first system, ```mt1```, presents large differences in their RMSD values. An important disturbance seems to occur around frame 900 for $rep0$ (but not for $rep1$) and a change in the trend of configurations can be noticed. Always in $rep0$ we observe an equilibrium region approximately between frame 2100 and frame 3800. However, before frame 2000 an extremely noisy region occurs, and after frame 4000 it seems that the configuration of the protein changes. Meanwhile, in $rep1$ the RMSD fluctuates around a constant value and is much less noisy than the $rep0$ one. The only relevant change occurs between frame 2000 and frame 3000, which might be a slight conformational change.
+
+
+### wt1
+The RMSD of $rep0$ is quite low and it seems to oscillate around a constant value. It seems that no major changes of configuration occur. On the other side, the RMSD of $rep1$ undergoes several changes. At frame 800 it changes abruptly, perhaps consequence of a similar disturbance as suffered by mt1_rep0. Until frame 4000 it seems that the protein stays in the same equilibrium configuration, only to then present extreme changes on the RMSD values.
+
+Overall, the system with only one subunit seems to be highly unstable, sometimes apparently reaching equilibrium quickly while other times undergoing extreme changes because of slight perturbations. This is most likely related to the fact that this system does not operate in nature, as the protein is expected to be constituted by two monomers. Perhaps this is so because having two monomers provides structural stability to the polypeptides, and could explain why this is the form found in nature. Effectively, when checking the evolution of the dimeric systems (```wt2```, ```mt2```), a higher stability is observed
+
+### mt2 and wt2
 It is noticeable how stable the ```wt2``` system is with respect to the other trajectories. However, this should not be a surprise, as this system is the wild-type dimeric form prevalent in nature. The ```mt2``` system is also quite stable, with seemingly only one relevant conformational change in both runs. This change occurs between frame 4000 and 6000, and, as it comes from the mutated system and its explanation is not evident, will be further analysed in [Detailed Analysis](03-Detailed-Analysis).
 
-## RMSD visualization - 2D
-It is also possible to build a RMSD matrix and represent it using an heatmap. The RMSD graphs represented above correspond to the first row in the respective matrix.
 
-The matrix are symmetric, and the values on the diagonal are $0$.
+### Dynamic RMSD 1D
+All classes inherited by ```visualizations.Plotter_RMSD_1D``` also allow to "slide" the reference frame in an interactive manner. This allows for a better understanding of the whole RMSD matrix, as exemplified bellow.
+
+![RMSD1D-mt1.gif](https://github.com/annaPini/CBProject/blob/main/report/animations/rmsd.gif)
+
+caption: by changing the reference frame, the plot represents the respective row of the RMSD matrix. Note that values on the diagonal are equal to 0, as expected.
+
+
+## RMSD visualization - 2D
+It is also possible to build a RMSD matrix and represent it using an heatmap. The static RMSD plots presented in the previous section correspond to the first row in the respective matrix. These matrices are symmetric, and the values on the diagonal are $0$.
 
 ![RMSD2D-mt1.jpg](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsd/2d_mt1.png)
 
-In $rep0$ map it seems a change in configuration occurs around frame 800. Other changes in configuration occur but the contrast is lower. In $rep1$ map the contrast is much lower, meaning that the protein does not undergoes major changes in its configurations. It is interesting to observe that two changes in the protein structure occur around frame 2500. In the 1D graph we could not grasp this information, because the RMSD are noisy.
-
 ![RMSD2D-mt2.jpg](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsd/2d_mt2.png)
-
-In $rep0$ only a change in the configuration occur around frame 5500. In $rep1$ several changes occurs, and the value of RMSD is in general higher than the ones in $rep0$.
 
 ![RMSD2D-wt1.jpg](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsd/2d_wt1.png)
 
-Here we observe two deeply different behaviour in the RMSD. In $rep0$ the values are substantially constant and it seems that no important changes in the configuration occur. In $rep1$ a clear change in the configuration occurs around frame 4000.
-
 ![RMSD2D-wt2.jpg](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsd/2d_wt2.png)
 
+
+### mt1
+In $rep0$ map it seems a change in configuration occurs around frame 800. Other changes in configuration occur but the contrast is lower. In $rep1$ map the contrast is much lower, meaning that the protein does not undergoes major changes in its configurations. It is interesting to observe that two changes in the protein structure occur around frame 2500. In the 1D graph we could not grasp this information, because the RMSD are noisy.
+
+### mt2
+In $rep0$ only a change in the configuration occur around frame 5500. In $rep1$ several changes occurs, and the value of RMSD is in general higher than the ones in $rep0$.
+
+### wt1
+Here we observe two deeply different behaviour in the RMSD. In $rep0$ the values are substantially constant and it seems that no important changes in the configuration occur. In $rep1$ a clear change in the configuration occurs around frame 4000.
+
+### wt2
 The RMSD values in both repetitions seems to be similar. In $rep1$ a change in conformation seems to occur around frame 3000.
 
 # RMSF
