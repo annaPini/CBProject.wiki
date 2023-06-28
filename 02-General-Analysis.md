@@ -159,3 +159,14 @@ Here we show as an example a contact maps calculated at the initial frame of the
 
 The most dark parts represent the regions in which there is more contact between the residues, while the brightest parts correspond to the regions in which there is less contact. In the contact map on the right a discontinuous line in the indicates the region in which the first subunit ends and the second one begins. It can be observed that the map is symmetric.
 Some secondary structure can be inferred by observing the lines tangent to the main diagonal, namely antiparallel $\beta$ sheets. 
+
+# Block Analysis
+After all the previous methodologies, we wonder if the system has reached equilibrium. A way to have an idea on how equilibrated it might be is to use Block Analysis.
+
+![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/mt1.png)
+
+![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/mt2.png)
+
+![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/wt1.png)
+
+![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/wt2.png)
