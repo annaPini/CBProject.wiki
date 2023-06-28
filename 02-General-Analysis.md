@@ -104,32 +104,26 @@ The RMSF related to atom $i$ is defined as:
 $$ RMSF_{i} = \sqrt{<\Delta \vec{r_{i}}>^{2}} $$
 where $<\Delta \vec{r_{i}}>$ is the mean deviation of the atom from its equilibrium position.
 
+For better understanding the behaviour of the RMSD values, we can observe the RMSF for their trajectories. In the graphs below, whenever an atom hasa larger RMSF, they are more mobile during the evolution of the protein.
 
 ## Comparing repetitions of the same system
-
-In the graphs below it can be seen that some atoms have a larger RMSF, meaning that they are more mobile during the evolution of the protein.
-
 ![RMSF-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/mt1.png)
+![RMSF-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/mt2.png)
+![RMSF-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/wt1.png)
+![RMSF-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/wt2.png)
 
-The RMSF values for $rep0$ are in general larger than the values calculated for $rep1$. This means that the atoms oscillate more around their equilibrium position in $rep0$ than in $rep1$.
-The RMSF graphs are compatible with the RMSD ones. As regards $rep0$, we can observe non constant regions, which could correspond to changes in the conformation of the protein. In these regions, the atoms are expected to move more, than we expect an higher value of the RMSF. On the other hand, the RMSD values calculated for $rep1$ seem to oscillate around a constant value. This means that probably conformational changes do not occur, then the atoms are expected to slightly move around their equilibrium position.
+For $mt1$ and $wt1$, the RMSF values differ significantly between $rep0$ and $rep1$, which is compatible with the high difference between the RMSD matrices of said systems. Futhermore, the high variations on the RMSD map for $wt1_rep1$ can be explained by the large values of RMSF of its residues, specially near the terminal 306. On the other hand, RMSF values between $rep0$ and $rep1$ for $mt2$ and $wt2$ are more similar, reflecting the similarity between their RMSD matrices.
 
-![RMSF-mt1_rep0-mt2_rep0.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/mt1_mt2.png)
+
+## Comparing different systems
+![RMSF-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/mt1_mt2.png)
+![RMSF-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/wt1_wt2.png)
+![RMSF-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/mt1_wt1.png)
+![RMSF-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/mt2_wt2.png)
 
 Here we present the RMSF of the whole protein with the one computed for only a subunit. In this way we can explore how the fluctuations of atoms in a given subunit are correlated to the fluctuations in the other subunit.
-We observe that for the protein with two subunits the RMSF is lower than the one calculate for one subunit alone. This means that the system with two subunits is more stable than the system with only one subunit.
 
-
-![RMSF-mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/mt2.png)
-
-![RMSF-mt2_rep0-wt2_rep0.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/mt2_wt2.png)
-
-![RMSF-wt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/wt1.png)
-
-![RMSF-wt1_rep0-wt2_rep0.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/wt1_wt2.png)
-
-![RMSF-wt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rmsf/wt2.png)
-
+We observe that when the mutation is introduced to a single subunit, it becomes more unstable (higher RMSF values). However, when grouping the subunits in a dimeric form, both $wt2$ and $mt2$ reach a similar stability. This reaffirms the idea that the subunits are more stable when they are in a dimeric complex, as is the case of 8DFN and 7SI9 in their natural state.
 
 
 # Radius of Gyration
