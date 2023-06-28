@@ -15,12 +15,12 @@ This model, as many other frequently used, ignores the proton hopping from one m
 A more quantitative way to investigate the distribution of water molecules around the protein consists in using SASA, a GROMACS tool which computes the solvent accessible surface area. The input file consists in all the non solvent atoms, that is the entire protein. Starting from this input the entire surface of the protein is calculated. From the WAD analysis we noticed that some regions of the protein are hydrophilic and some other are hydrophobic.
 
 ![sasa-area.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/area.png)
-Here is estimated the surface of the protein which is accessible by the solvent for each frame. It seems that the area is increasing until $100000 ps$ and then 
+Here is estimated the surface of the protein which is accessible by the solvent for each frame. It seems that the area is increasing until $100000 ps$ and then it oscillates around a constant value. We noticed that the noise is quite high then it is infere which trend the data follow. This is especially the case for (plot 2) with the area per atom over the trajectory. Here we can observe four atoms above $0.4$ (atoms 704, 705, 5383, 5384) which are terminal oxygen for a glutamine groups. The residue is large and very hydrophilic so it makes sense that they tend to be in the exterior in contact with water. In (plot 3) is represented the area per residue over the trajectory and the trend tends to be similar to the one observed in (plot 2). We observe that there are two residues with an area higher than $2$, namely the $222$ and $154$.
 
-![sasa-oa.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/oa.png)
+![sasa-oa.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/oa.png) (plot 1)
 
-![sasa-or.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/or.png)
+![sasa-or.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/or.png) (plot 2)
 
-![sasa-sfe.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/sfe.png)
+![sasa-sfe.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/sfe.png) (plot 3)
 
 ![sasa-volume.png](https://github.com/annaPini/CBProject/blob/main/report/figures/sasa/volume.png)
