@@ -4,7 +4,7 @@ We compare the theoretical ramachandran map with the experimental one to check i
 ![RAMA-mt1.png](https://github.com/annaPini/CBProject/blob/main/report/figures/rama/mt1.png)
 
 
-caption: In the graph is represented the Ramachandran map for the protein. Each point represents a frame in the simulation. 
+caption: In the graphs are represented the Ramachandran maps for the protein, both the wild type and the mutated type. Each point represents a frame in the simulation. With the slider at the bottom it is possible to change the frame for which the map is computed. 
 # RMSD
 From the trajectories visualized in VMD it can be seen how the protein fluctuates during its evolution in water. The first frame, which is the PDB file taken from crystallographic experiments, represents the protein in a structure far from equilibrium.
 During its evolution, the system should move towards a minimum of the free energy, and reach more stable configurations.
