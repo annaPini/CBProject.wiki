@@ -161,7 +161,14 @@ The most dark parts represent the regions in which there is more contact between
 Some secondary structure can be inferred by observing the lines tangent to the main diagonal, namely antiparallel $\beta$ sheets. 
 
 # Block Analysis
-After all the previous methodologies, we wonder if the system has reached equilibrium. A way to have an idea on how equilibrated it might be is to use Block Analysis.
+During this first part of the analysis we tried to understand wheter the system has reached equilibrium during the simulation but the variables we observed only gave us some indications. To asses if the system has equilibrated is useful to evaluate the correlation time $\tau_f$ by means of the Block Analysis. 
+
+The block averaging analysis is another way to estimate the autocorrelation time $\tau_f$.  A trajectory with $N = M\cdot n$ snapshots is divided into $M$ segments of length $n$ with $n =1, 2, \dots$. Compute $M$ averages, one in each block:
+$$\langle f\rangle_i, \qquad i = =1, \dots, M$$
+Compute the standard deviation $\sigma_n$ for each value of $n$.
+Running estimate of the overall standard error:
+$$BSE(f, n) = \frac{\sigma_n}{\sqrt{M}}$$  
+For small values of $n$ and high values of $M$, the $BSE$ (Block standard error) under-estimates the statistical error, because we are assuming that all dta points are linearly independent when in fact they are not. The $BSE$ reaches a plateau (does not depend on $n$ anymore) once the blocks are independent of one another, which means that we have included in a block a number of snapshot which correspond to a time equal or grater than the autocorrelation time. At this point it does not matter anymore how the system is subdivided into blocks.
 
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/mt1.png)
 
