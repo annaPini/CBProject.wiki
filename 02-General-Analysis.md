@@ -162,6 +162,7 @@ Some secondary structure can be inferred by observing the lines tangent to the m
 
 # Block Analysis
 During this first part of the analysis we tried to understand wheter the system has reached equilibrium during the simulation but the variables we observed only gave us some indications. Looking at the RMSD, one of the most important indicators of equilibrium, we noticed that its values had an approximately constant trend toward the end even if many fluctuations were present. To better understand how the RMSD behaves could be useful to estimate how many independent values there are, which means to the correlation time $\tau_f$ by means of the Block Analysis on the RMSD.
+### Block Averaging Analysis method
 The Block Averaging Analysis is anelegant method to estimate the autocorrelation time $\tau_f$. A trajectory with $N = M\cdot n$ snapshots is divided into $M$ segments of length $n$ with $n =1, 2, \dots$. For each block we can compute the average
 $$\langle f\rangle_i, \qquad i = =1, \dots, M$$
 and the standard deviation $\sigma_n$ for each value of $n$. The running estimate of the overall standard error is defined as
@@ -169,10 +170,8 @@ $$BSE(f, n) = \frac{\sigma_n}{\sqrt{M}}.$$
 For small values of $n$ and high values of $M$, the $BSE$ (Block standard error) under-estimates the statistical error, because we are assuming that all data points are linearly independent when in fact they are not. The $BSE$ reaches a plateau (does not depend on $n$ anymore) once the blocks are independent of one another, which means that we have included in a block a number of snapshot which correspond to a time equal or grater than the autocorrelation time. At this point it does not matter anymore how the system is subdivided into blocks.
 
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/mt1.png)
-
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/mt2.png)
-
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/wt1.png)
-
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/wt2.png)
-In these graphs is represented the $BSE$ for the four systems calculated with two different methods. We noticed that for the systems with one subunit the $BSE$ assume different trends in the two repetitions. The correlation time should correspond with the beginning of the plateau, then in the case of the $rep1$  From our graphs it seems that a first plateau is reached around 
+
+In these graphs is represented the $BSE$ for the four systems calculated with two different methods. We noticed that for the systems with one subunit the $BSE$ assume different trends in the two repetitions. The flat line in these graphs does not give any important information. The vertical lines correspond to the points in which we switch from a block to another.
