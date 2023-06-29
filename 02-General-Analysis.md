@@ -168,6 +168,9 @@ $$\langle f\rangle_i, \qquad i = =1, \dots, M$$
 and the standard deviation $\sigma_n$ for each value of $n$. The running estimate of the overall standard error is defined as
 $$BSE(f, n) = \frac{\sigma_n}{\sqrt{M}}.$$  
 For small values of $n$ and high values of $M$, the $BSE$ (Block standard error) under-estimates the statistical error, because we are assuming that all data points are linearly independent when in fact they are not. The $BSE$ reaches a plateau (does not depend on $n$ anymore) once the blocks are independent of one another, which means that we have included in a block a number of snapshot which correspond to a time equal or grater than the autocorrelation time. At this point it does not matter anymore how the system is subdivided into blocks.
+Once the correlation time, or the correspondent frame has been estimated, it is possible to calculate the number of independent values of the RMSD as 
+$$N_{RMSD}^{ind}\simeq\frac{F_{sim}}{F_{corr}}$$
+where $F_{sim}=6000$ is the total number of frames in the simulation and $F_{corr}$ is the frame at which the BSE reaches a plateau.
 
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/mt1.png)
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/mt2.png)
@@ -175,3 +178,17 @@ For small values of $n$ and high values of $M$, the $BSE$ (Block standard error)
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/wt2.png)
 
 In these graphs is represented the $BSE$ for the four systems calculated with two different methods. We noticed that for the systems with one subunit the $BSE$ assume different trends in the two repetitions. The flat line in these graphs does not give any important information. The vertical lines correspond to the points in which we switch from a block to another.
+
+MT1: The cframe for which BSE seems to reach the plateau is $F_{corr0} =1000$ for $rep0$ and $F_{corr1} =200$ for $rep1$. In this case we observe that the BSE for $rep1$ appears as a constant line and we could not precisely estimate $F_{corr1}$. The number of independent RMSD values is $$
+WT1:
+MT2:
+WT2:
+
+
+
+mt1: t_corr = 1000 (0.9) RMSD0:4-9 t_corr = 200?? (0) RMSD1:1.8
+mt2: t_corr = 750 (0.12) RMSD0:1-3 t_corr = 1250 (0.23) RMSD1:1-4
+wt1: t_corr = 200?? (0) RMSD0: 1.8 t_corr = 1000 (1.4) RMSD1: 2-10
+wt2: t_corr = 1000 (0.12) RMSD0:1-2 t_corr = 750 (0.06) RMSD1:1-2.3
+
+t_sim = 6000
