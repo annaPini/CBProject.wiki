@@ -179,16 +179,7 @@ where $F_{sim}=6000$ is the total number of frames in the simulation and $F_{cor
 
 In these graphs is represented the $BSE$ for the four systems calculated with two different methods. We noticed that for the systems with one subunit the $BSE$ assume different trends in the two repetitions. The flat line in these graphs does not give any important information. The vertical lines correspond to the points in which we switch from a block to another.
 
-MT1: The cframe for which BSE seems to reach the plateau is $F_{corr0} =1000$ for $rep0$ and $F_{corr1} =200$ for $rep1$. In this case we observe that the BSE for $rep1$ appears as a constant line and we could not precisely estimate $F_{corr1}$. The number of independent RMSD values is $$
-WT1:
-MT2:
-WT2:
-
-
-
-mt1: t_corr = 1000 (0.9) RMSD0:4-9 t_corr = 200?? (0) RMSD1:1.8
-mt2: t_corr = 750 (0.12) RMSD0:1-3 t_corr = 1250 (0.23) RMSD1:1-4
-wt1: t_corr = 200?? (0) RMSD0: 1.8 t_corr = 1000 (1.4) RMSD1: 2-10
-wt2: t_corr = 1000 (0.12) RMSD0:1-2 t_corr = 750 (0.06) RMSD1:1-2.3
-
-t_sim = 6000
+MT1: The frame for which BSE seems to reach the plateau is $F_{corr0} =1000$ for $rep0$ and $F_{corr1} =200$ for $rep1$. In this last case we observe that the BSE for $rep1$ appears as a constant line and we could not precisely estimate $F_{corr1}$. The number of independent RMSD values is $6$ values for $rep0$ and $30$ values for $rep1$. 
+WT1:The frame for which BSE seems to reach the plateau is $F_{corr0} =200$ for $rep0$ and $F_{corr1} =1000$ for $rep1$. In this last case we observe that the BSE for $rep0$ appears as a constant line and we could not precisely estimate $F_{corr0}$. The number of independent RMSD values is $30$ values for $rep0$ and $6$ values for $rep1$.
+MT2: The frame for which BSE seems to reach the plateau is $F_{corr0} =750$ for $rep0$ and $F_{corr1} =1250$ for $rep1$. The number of independent RMSD values is $8$ values for $rep0$ and $5$ values for $rep1$.
+WT2:The frame for which BSE seems to reach the plateau is $F_{corr0} =1000$ for $rep0$ and $F_{corr1} =750$ for $rep1$. The number of independent RMSD values is $6$ values for $rep0$ and $8$ values for $rep1$.
