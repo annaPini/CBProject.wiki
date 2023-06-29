@@ -178,8 +178,9 @@ where $F_{sim}=6000$ is the total number of frames in the simulation and $F_{cor
 ![bse/mt2.png](https://github.com/annaPini/CBProject/blob/main/report/figures/bse/wt2.png)
 
 In these graphs is represented the $BSE$ for the four systems calculated with two different methods. We noticed that for the systems with one subunit the $BSE$ assume different trends in the two repetitions. The flat line in these graphs does not give any important information. The vertical lines correspond to the points in which we switch from a block to another.
-
-MT1: The frame for which BSE seems to reach the plateau is $F_{corr0} =1000$ for $rep0$ and $F_{corr1} =200$ for $rep1$. In this last case we observe that the BSE for $rep1$ appears as a constant line and we could not precisely estimate $F_{corr1}$. The number of independent RMSD values is $6$ values for $rep0$ and $30$ values for $rep1$. 
-WT1:The frame for which BSE seems to reach the plateau is $F_{corr0} =200$ for $rep0$ and $F_{corr1} =1000$ for $rep1$. In this last case we observe that the BSE for $rep0$ appears as a constant line and we could not precisely estimate $F_{corr0}$. The number of independent RMSD values is $30$ values for $rep0$ and $6$ values for $rep1$.
-MT2: The frame for which BSE seems to reach the plateau is $F_{corr0} =750$ for $rep0$ and $F_{corr1} =1250$ for $rep1$. The number of independent RMSD values is $8$ values for $rep0$ and $5$ values for $rep1$.
-WT2:The frame for which BSE seems to reach the plateau is $F_{corr0} =1000$ for $rep0$ and $F_{corr1} =750$ for $rep1$. The number of independent RMSD values is $6$ values for $rep0$ and $8$ values for $rep1$.
+\begin{itemize}
+\item MT1: The frame for which BSE seems to reach the plateau is $F_{corr0} =1000$ for $rep0$ and $F_{corr1} =200$ for $rep1$. In this last case we observe that the BSE for $rep1$ appears as a constant line and we could not precisely estimate $F_{corr1}$. The number of independent RMSD values is $6$ values for $rep0$ and $30$ values for $rep1$. 
+\item WT1:The frame for which BSE seems to reach the plateau is $F_{corr0} =200$ for $rep0$ and $F_{corr1} =1000$ for $rep1$. In this last case we observe that the BSE for $rep0$ appears as a constant line and we could not precisely estimate $F_{corr0}$. The number of independent RMSD values is $30$ values for $rep0$ and $6$ values for $rep1$.
+\item MT2: The frame for which BSE seems to reach the plateau is $F_{corr0} =750$ for $rep0$ and $F_{corr1} =1250$ for $rep1$. The number of independent RMSD values is $8$ values for $rep0$ and $5$ values for $rep1$.
+\item WT2:The frame for which BSE seems to reach the plateau is $F_{corr0} =1000$ for $rep0$ and $F_{corr1} =750$ for $rep1$. The number of independent RMSD values is $6$ values for $rep0$ and $8$ values for $rep1$.
+\end{itemize}
